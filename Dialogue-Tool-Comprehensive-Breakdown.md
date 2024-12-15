@@ -10,9 +10,9 @@ Edge Management: It is directly linked to the script responsible for creating co
 Where to Modify:
 Node Creation: Changes to the node’s properties such as name, position, or how nodes interact with each other should be handled here.
 
-Serialization: This script handles how nodes are saved or loaded from storage, so adjustments related to node serialization (e.g., how nodes are saved in a file) need to be made here.
+Serialization: This script handles how nodes are saved or loaded from storage, so adjustments related to node serialization (eg; how nodes are saved in a file) need to be made here.
 
-Display: Any modifications to how nodes are visually displayed (e.g., size, color) or initialized in the user interface should be added or modified in this script.
+Display: Any modifications to how nodes are visually displayed (eg;  size, color) or initialized in the user interface should be added or modified in this script.
 
 Functionality:
 Storing Node Data: Each node contains a name, position, and reference to connected nodes. These elements form the core data for building a graph.
@@ -39,7 +39,7 @@ Group Creation: Any changes related to how groups are created or how new nodes a
 
 Group Removal and Renaming: This script is responsible for handling the removal or renaming of groups. If there are changes to how groups are handled or serialized, they should be adjusted here.
 
-Styling and Error Handling: Modify how groups are visually represented, including error states (e.g., duplicated group titles).
+Styling and Error Handling: Modify how groups are visually represented, including error states (eg;  duplicated group titles).
 
 Functionality:
 
@@ -55,14 +55,14 @@ Linked To:
 
 Node Script: Each edge connects two nodes. This script references nodes via their input and output properties. Changes in how edges interact with nodes should be managed here.
 
-Graph System: Edges are part of the graph system, and any changes related to how edges are handled in the overall graph (e.g., creation, deletion) should be made here.
+Graph System: Edges are part of the graph system, and any changes related to how edges are handled in the overall graph (eg;  creation, deletion) should be made here.
 
-Choice Data: The Edge script interacts with choice data (e.g., DSChoiceSaveData) to assign specific IDs and maintain links between nodes and their connections.
+Choice Data: The Edge script interacts with choice data (eg;  DSChoiceSaveData) to assign specific IDs and maintain links between nodes and their connections.
 
 Where to Modify:
 
 Edge Creation and Removal: Any changes related to how edges are created or removed, especially when new nodes are added or deleted, should be implemented here.
-Choice Data Handling: If you need to adjust how choices are stored or how data flows between edges and nodes (e.g., in dialogue systems), the edge script is where changes should occur.
+Choice Data Handling: If you need to adjust how choices are stored or how data flows between edges and nodes (eg;  in dialogue systems), the edge script is where changes should occur.
 
 Functionality:
 
@@ -84,13 +84,13 @@ Group Management: It’s responsible for grouping nodes and handling any changes
 UI Interaction: The GraphView script also handles UI elements like right-click menus for adding nodes or editing elements.
 
 Where to Modify:
-Graph Layout and Interaction: If changes are needed in how nodes are visually arranged or how users interact with the graph (e.g., right-click actions, node selection), they should be handled here.
+Graph Layout and Interaction: If changes are needed in how nodes are visually arranged or how users interact with the graph (eg;  right-click actions, node selection), they should be handled here.
 
 Edge and Group Updates: Modifications to how edges and groups behave when nodes are added, removed, or renamed should be managed in this script.
 
 Functionality:
 
-Dynamic Updates: This script updates the graph dynamically based on user input or changes in the graph structure (e.g., adding/removing nodes or edges).
+Dynamic Updates: This script updates the graph dynamically based on user input or changes in the graph structure (eg;  adding/removing nodes or edges).
 
 Node Group Management: It handles the visual grouping of nodes and updates the graph when a node is grouped or ungrouped.
 
@@ -119,9 +119,9 @@ Functionality:
 
 Graph Construction: This script handles the creation of new nodes, edges, and groups. It initializes the graph, adding nodes based on user input or data from a saved file.
 
-Serialization and Persistence: It ensures the graph is saved and loaded correctly, storing the entire graph structure in a serialized format (e.g., JSON or XML).
+Serialization and Persistence: It ensures the graph is saved and loaded correctly, storing the entire graph structure in a serialized format
 
-Graph Updates: The GraphSystem script listens for changes in the graph (e.g., node or edge additions, deletions) and ensures that the graph's structure is updated in real-time.
+Graph Updates: The GraphSystem script listens for changes in the graph (eg;  node or edge additions, deletions) and ensures that the graph's structure is updated in real-time.
 
 6. ChoiceData Script
 
@@ -135,7 +135,7 @@ Graph System: The graph system uses the ChoiceData script to create and store de
 
 Where to Modify:
 Choice Representation: Modifications to how choices are stored, represented, or updated between nodes should be handled here.
-UI Updates: If changes are needed in the UI to represent different choices (e.g., changing how options are displayed to the user), this script should be updated.
+UI Updates: If changes are needed in the UI to represent different choices (eg;  changing how options are displayed to the user), this script should be updated.
 
 Choice Data Serialization: This script is responsible for serializing choice data, so if you need to modify how choices are saved or loaded, you should do so here.
 
@@ -161,14 +161,14 @@ Where to Modify:
 
 UI Layout and Visuals: Changes to how the graph and its elements (nodes, edges, and groups) are displayed in the UI should be made here.
 
-Node/Edge Representation: If the visual appearance of nodes or edges (e.g., size, color, labels) needs to change, modify the UIHandler script accordingly.
+Node/Edge Representation: If the visual appearance of nodes or edges (eg;  size, color, labels) needs to change, modify the UIHandler script accordingly.
 
 Choice Option Display: If modifications are needed for how choices are presented to the user (e.g., layout, font, interaction style), the UIHandler script should be updated.
 
 Functionality:
 Displaying Graph Data: It pulls data from the GraphSystem, Node, and Edge scripts and updates the user interface accordingly, ensuring that the graph structure is visually represented.
 
-Updating UI Elements: As changes occur in the graph (e.g., new nodes, edges, or groups), this script dynamically updates the UI to reflect those changes.
+Updating UI Elements: As changes occur in the graph (eg;  new nodes, edges, or groups), this script dynamically updates the UI to reflect those changes.
 
 Choice UI Updates: It manages the presentation of choice data, ensuring that when a user is presented with decision points, the choices are displayed correctly.
 
@@ -183,9 +183,9 @@ Node, Edge, and Group Scripts: This script ensures that all the elements within 
 
 Where to Modify:
 
-Serialization Format: If you need to change how the data is saved (e.g., using a different file format like XML, JSON, or binary), make modifications here.
+Serialization Format: If you need to change how the data is saved (eg;  using a different file format like XML, JSON, or binary), make modifications here.
 
-Saving/Loading Logic: If changes are required in how the graph data is loaded or saved (e.g., custom error handling or new fields), those changes should be done in this script.
+Saving/Loading Logic: If changes are required in how the graph data is loaded or saved (eg; custom error handling or new fields), those changes should be done in this script.
 
 Functionality:
 Saving Graph Data: The script converts the entire graph structure (nodes, edges, groups) into a serialized format and saves it to a file or database.
@@ -208,7 +208,7 @@ Where to Modify:
 
 Node Editing: Any changes related to how nodes are created, deleted, or modified in the editor should be handled here.
 
-User Interaction: If you need to modify how users interact with the editor (e.g., drag-and-drop functionality or right-click options), this should be done in the NodeEditor script.
+User Interaction: If you need to modify how users interact with the editor (eg;  drag-and-drop functionality or right-click options), this should be done in the NodeEditor script.
 
 Functionality:
 
@@ -216,7 +216,7 @@ Editing Nodes: The NodeEditor allows users to interactively add, edit, and delet
 
 Drag and Drop: It may also support dragging nodes to new locations, facilitating the visual organization of the graph.
 
-Right-Click Context Menus: It includes logic for managing context menus (e.g., right-click to delete or rename nodes).
+Right-Click Context Menus: It includes logic for managing context menus (eg;  right-click to delete or rename nodes).
 
 10. ErrorManager Script
 
@@ -230,7 +230,7 @@ UIHandler: It works with the UIHandler to display error messages to the user in 
 
 Where to Modify:
 
-Error Detection: If new error types or validation rules need to be introduced (e.g., invalid data inputs or conflicting node connections), this should be modified in the ErrorManager.
+Error Detection: If new error types or validation rules need to be introduced (eg;  invalid data inputs or conflicting node connections), this should be modified in the ErrorManager.
 
 Error Display: Changes to how errors are presented to the user in the UI, such as using different colors, styles, or pop-ups, should be made here.
 
@@ -241,5 +241,3 @@ Tracking Errors: The script monitors the graph as it is being edited and flags a
 Displaying Errors: It then communicates these errors to the UIHandler, which displays them to the user in a meaningful way.
 
 Fixing Errors: The script may also offer suggestions for fixing errors or guide the user through resolving issues.
-
-
